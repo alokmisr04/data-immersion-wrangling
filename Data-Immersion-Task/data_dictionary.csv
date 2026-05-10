@@ -1,0 +1,8 @@
+column_name,description,data_type,example,business_use
+customer_id,Unique customer ID,int,101,Identify customers
+name,Customer name,object,Alok,Customer identification
+age,Customer age,float,21,Customer segmentation
+gender,Gender of customer,object,Male,Marketing analysis
+city,Customer city,object,Delhi,Regional analysis
+purchase_amount,Purchase amount,float,2500,Sales analysis
+purchase_date,Purchase date,object,2025-01-12,Trend analysis
